@@ -8,8 +8,6 @@
 |---|---|
 | [`agent-flow`](agent-flow/) | pstack の playbook を、設計から opened なセルフレビュー済み PR まで通す実行ハーネス。GitHub の tracking issue を黒板にする（pstack plugin・gh・Issues が前提）。 |
 | [`closing`](closing/) | 作業の締め。状態を棚卸しし、引継ぎを記録し、安全が実出力で示せる片付けだけを承認なしで行う。 |
-| [`codex-review`](codex-review/) | codex CLI を使ったコード / プランのレビューと、指摘に基づく修正。 |
-| [`cursor-delegate`](cursor-delegate/) | 小さく明確なタスクを Cursor agent CLI へ直接委譲し(Claude の subagent を挟まない)、受入チェックの exit code で判定する。 |
 | [`feature-inbox`](feature-inbox/) | epic / feature 単位の inbox issue。未決・課題・報告・引継ぎを人間とエージェントが共有し、サマリとトリアージ支援を行う。 |
 | [`herdr`](herdr/) | Herdr v2 の中で、`hc --skill` / `herdr-app --skill` の最新マニュアルを読ませる入口。v1 の `herdr` コマンドは使わせない。 |
 | [`incremental-commit`](incremental-commit/) | 変更を論理単位・物理単位に分割してコミットする。 |
@@ -47,10 +45,6 @@ npx degit dameleon/skills/<skill-name>
 ```
 
 これらは [Agent Skills](https://agentskills.io) のオープン形式に従うため、APM なしでも仕様互換のエージェント（Claude Code, Codex, opencode, Gemini CLI, Cursor …）でそのまま使える。
-
-## Agents
-
-[`agents/`](agents/) に、スキルから参照される subagent 定義を置いている（Claude Code / Cursor 向け）。自動インストールされない手動導入用のサンプルで、導入手順は [`agents/README.md`](agents/README.md) を参照。
 
 ## License
 
